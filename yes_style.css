@@ -1,0 +1,44 @@
+body {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    height: 100vh;
+    margin: 0;
+    background-color: #f9e3e3;
+    font-family: 'Arial', sans-serif;
+}
+
+.container {
+    text-align: center;
+    position: relative;
+    /* ✅ allows absolute positioning inside */
+    padding-right: 320px;
+    /* ✅ space so the right gif doesn't cover the center */
+}
+
+.header_text {
+    font-size: 3em;
+    color: #d32f2f;
+}
+
+.gif_container img {
+    width: 100%;
+    max-width: 500px;
+    height: auto;
+}
+
+/* ✅ second gif pinned to the far right */
+.gif_right {
+    position: absolute;
+    top: 140px;
+    /* adjust up/down */
+    right: -280px;
+    /* pushes it to the far right side */
+}
+
+.gif_right img {
+    max-width: 260px;
+    /* size of right gif */
+    width: 260px;
+    height: auto;
+}
